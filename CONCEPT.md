@@ -4,7 +4,7 @@ Status: **scoping only — nothing built yet**. This doc is the handoff brief fo
 model implements Phase 1.
 
 > Written while the game lived in the `/game/` folder of the j-guyy.github.io repo; "this
-> site" below means that one. It has since moved to its own repo, served at the same URL.
+> site" below means that one. It has since moved to its own repo and to `/creature-quest/`.
 
 ## Goal
 

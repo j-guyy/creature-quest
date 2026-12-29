@@ -160,7 +160,7 @@ test('the standalone tool pages load cleanly', opts, async () => {
   for (const page of ['editor.html', 'route-editor.html', 'battle-sim.html']) {
     const game = await openGame({ query: '' });
     try {
-      await game.page.goto(`${game.page.url().replace(/\/game\/index\.html.*$/, '')}/game/${page}`, {
+      await game.page.goto(`${game.page.url().replace(/\/creature-quest\/index\.html.*$/, '')}/creature-quest/${page}`, {
         waitUntil: 'networkidle',
       });
       await game.page.waitForTimeout(800);

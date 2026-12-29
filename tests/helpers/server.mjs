@@ -9,9 +9,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { GAME_DIR } from './load.mjs';
 
-// GitHub Pages serves this repo under /game/, so the tests do too: a path that
+// GitHub Pages serves this repo under /creature-quest/, so the tests do too: a path that
 // only works from the domain root fails here as it would on the live site.
-const BASE = '/game/';
+const BASE = '/creature-quest/';
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',

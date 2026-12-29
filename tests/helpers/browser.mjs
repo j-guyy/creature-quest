@@ -37,7 +37,7 @@ export const available = playwright !== null;
 export const unavailableReason =
   'playwright not found — install it, or set PLAYWRIGHT_MODULE, to run the browser tests';
 
-// Opens /game/ in a fresh page. `save` (optional) is written to localStorage
+// Opens /creature-quest/ in a fresh page. `save` (optional) is written to localStorage
 // before the game boots, so a test can start from any point in the game
 // without playing through to it.
 export async function openGame({ save = null, query = '', audit = false } = {}) {
@@ -61,7 +61,7 @@ export async function openGame({ save = null, query = '', audit = false } = {}) 
   // ahead of any drawing.
   if (audit) await page.addInitScript(recorderScript);
 
-  await page.goto(`${server.url}/game/index.html${query}`, { waitUntil: 'networkidle' });
+  await page.goto(`${server.url}/creature-quest/index.html${query}`, { waitUntil: 'networkidle' });
   await page.waitForTimeout(1000); // boot: data fetch + sprite preload
 
   const api = {

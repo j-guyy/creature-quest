@@ -303,7 +303,7 @@ export class Dex {
   }
 }
 
-// The creature editor (/game/editor.html) can store a full creatures.json
+// The creature editor (/creature-quest/editor.html) can store a full creatures.json
 // override in localStorage; when present it takes precedence over the file so
 // edits are playable immediately without touching the repo.
 export const CREATURES_OVERRIDE_KEY = 'jg_creature_game_creatures_override';

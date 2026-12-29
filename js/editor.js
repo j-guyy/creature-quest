@@ -1,4 +1,4 @@
-// editor.js — standalone creature-editor tool (loaded by /game/editor.html).
+// editor.js — standalone creature-editor tool (loaded by /creature-quest/editor.html).
 //
 // Edits the full roster: stats, types, learnsets, evolutions, placeholder
 // sprite parameters, and text. Persistence model (no build step on this site):

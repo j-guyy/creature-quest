@@ -1,5 +1,5 @@
 {
-  "_comment": "Roster of 19 original placeholder species. baseStats now include spAttack/spDefense (Phase 3 special split). `ability` is one ability id (see abilities.json). learnset entries are {level, move}; a creature knows the last 4 moves at-or-below its level. evolvesTo: {species, level}. baseExp drives XP yield (baseExp * level / 7). entry is the dex text; flavor is the short blurb (starter select). shape+glyph+accent drive the placeholder sprite. Editable via /game/editor.html.",
+  "_comment": "Roster of 19 original placeholder species. baseStats now include spAttack/spDefense (Phase 3 special split). `ability` is one ability id (see abilities.json). learnset entries are {level, move}; a creature knows the last 4 moves at-or-below its level. evolvesTo: {species, level}. baseExp drives XP yield (baseExp * level / 7). entry is the dex text; flavor is the short blurb (starter select). shape+glyph+accent drive the placeholder sprite. Editable via /creature-quest/editor.html.",
   "creatures": {
     "emberling": {
       "name": "Emberling",

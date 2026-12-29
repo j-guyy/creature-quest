@@ -7,10 +7,11 @@ CONCEPT.md for the design and what each phase added, tests/README.md for the tes
   Node and holds the test scripts. Pushing to `main` deploys through GitHub Pages.
 - **Run the tests after any change**: `npm run test:unit` (~1s), `npm test` for everything
   (the browser layer skips itself without Playwright). CI runs both.
-- **Keep paths relative.** The game is served from `/game/`, not the domain root.
-- **Keep the repo name `game` and the j-guyy.github.io domain.** Saves are in
-  `localStorage`, which belongs to the domain; moving host loses players' saves. The domain is
-  shared with the j-guyy.github.io site, so prefix storage keys like the existing ones.
+- **Keep paths relative.** The game is served from `/creature-quest/`, not the domain root.
+- **Keep the j-guyy.github.io domain.** Saves are in `localStorage`, which belongs to the domain;
+  moving host loses players' saves. The domain is shared with the j-guyy.github.io site, so
+  prefix storage keys like the existing ones. The repo name is the URL path: renaming the repo
+  moves the game, and `/game/` on the main site redirects here.
 - **Saves are versioned** (`js/save.js`): when the shape changes, bump the version, add a
   migration and test it.
 - **Content is data**: creatures, moves, abilities, items, machines, types and maps are JSON in

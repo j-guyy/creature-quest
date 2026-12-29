@@ -119,7 +119,7 @@ export class GameMap {
   }
 }
 
-// The route editor (/game/route-editor.html) can store a bundle of full map
+// The route editor (/creature-quest/route-editor.html) can store a bundle of full map
 // JSONs in localStorage; when a map id is present there it takes precedence
 // over the file, so edited routes are playable immediately without touching
 // the repo. Shape: { "<mapId>": <map json>, ... }.

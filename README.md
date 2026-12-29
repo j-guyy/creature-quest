@@ -3,7 +3,7 @@
 A small top-down, creature-collecting RPG with original creatures, written in plain
 JavaScript and drawn on a canvas. No framework, no build step, nothing to install.
 
-Play it at <https://j-guyy.github.io/game/>.
+Play it at <https://j-guyy.github.io/creature-quest/>.
 
 | Page | What it is |
 |---|---|

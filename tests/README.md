@@ -110,7 +110,7 @@ duration: the sleeper loses one action, then wakes on the one after.
 
 ### Browser tests
 
-`openGame({ save })` serves the repo under `/game/` (as GitHub Pages does), opens it, and can seed a save so a
+`openGame({ save })` serves the repo under `/creature-quest/` (as GitHub Pages does), opens it, and can seed a save so a
 test starts anywhere in the game without playing up to it:
 
 ```js

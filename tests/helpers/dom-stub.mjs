@@ -6,7 +6,7 @@
 // instance. Nothing under test cares what those draw calls produce, so the 2D
 // context is a no-op that records property writes and answers any method call.
 //
-// Import this before anything that reaches into game/js. Importing it twice is
+// Import this before anything that reaches into js. Importing it twice is
 // harmless — it never overwrites a real browser global.
 
 function stubContext() {

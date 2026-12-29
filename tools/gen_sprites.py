@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Procedural GBA-style pixel-art sprite generator for Creature Quest.
 
-Draws each of the 19 species in game/data/creatures.json as a distinct
+Draws each of the 19 species in data/creatures.json as a distinct
 creature silhouette (body archetype + ears/tail/wings/etc. per species),
 using the real Pokemon-style type-color palette plus each species' own
 `accent` color for markings. Everything is drawn on a 64x64 logical grid
@@ -12,8 +12,8 @@ hard-pixel-edge look the site's placeholder sprites already use.
 This is still procedural (not hand-painted) art, but aims for real body
 plans (head/ears/limbs/tail/wings) instead of the old circle+glyph shapes.
 
-Run: python3 game/tools/gen_sprites.py
-Output: game/images/creatures/<species-id>.png (192x192 RGBA)
+Run: python3 tools/gen_sprites.py
+Output: images/creatures/<species-id>.png (192x192 RGBA)
 """
 import json
 import math

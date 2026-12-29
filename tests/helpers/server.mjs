@@ -9,7 +9,9 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { GAME_DIR } from './load.mjs';
 
-const REPO_ROOT = path.resolve(GAME_DIR, '..');
+// GitHub Pages serves this repo under /game/, so the tests do too: a path that
+// only works from the domain root fails here as it would on the live site.
+const BASE = '/game/';
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -22,10 +24,14 @@ const MIME = {
   '.svg': 'image/svg+xml',
 };
 
-export async function startServer(root = REPO_ROOT) {
+export async function startServer(root = GAME_DIR) {
   const server = http.createServer((req, res) => {
     const urlPath = decodeURIComponent(new URL(req.url, 'http://localhost').pathname);
-    let filePath = path.join(root, urlPath);
+    if (!urlPath.startsWith(BASE)) {
+      res.writeHead(404).end('Not found');
+      return;
+    }
+    let filePath = path.join(root, urlPath.slice(BASE.length));
     // Keep the server inside the repo even if a test asks for ../../etc/passwd.
     if (!filePath.startsWith(root)) {
       res.writeHead(403).end('Forbidden');

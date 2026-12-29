@@ -5,7 +5,6 @@ modules under Node and runs in well under a second; the browser layer drives the
 real page in Chromium and needs Playwright, skipping itself when it is missing.
 
 ```bash
-cd game
 node --test "tests/*.test.mjs"     # everything (~35s, most of it the browser)
 npm run test:unit                  # rules and data only (~1s)
 npm run test:browser               # the game in a browser
@@ -111,7 +110,7 @@ duration: the sleeper loses one action, then wakes on the one after.
 
 ### Browser tests
 
-`openGame({ save })` serves the repo, opens `/game/`, and can seed a save so a
+`openGame({ save })` serves the repo under `/game/` (as GitHub Pages does), opens it, and can seed a save so a
 test starts anywhere in the game without playing up to it:
 
 ```js
@@ -125,8 +124,8 @@ assert.deepEqual(game.errors, []);   // console + page errors collected througho
 nothing internally, so a broken render or a bad data reference surfaces as a
 console error rather than a visible failure.
 
-## Why `game/package.json` exists
+## Why `package.json` exists
 
-Purely so Node treats `game/js/**/*.js` as ES modules and the tests can import
+Purely so Node treats `js/**/*.js` as ES modules and the tests can import
 them the same way the browser does. There is still no build step, nothing to
 install, and nothing about the site changes.

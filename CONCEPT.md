@@ -3,6 +3,9 @@
 Status: **scoping only — nothing built yet**. This doc is the handoff brief for whichever
 model implements Phase 1.
 
+> Written while the game lived in the `/game/` folder of the j-guyy.github.io repo; "this
+> site" below means that one. It has since moved to its own repo, served at the same URL.
+
 ## Goal
 
 A playable, top-down, tile-based creature-collecting RPG in the spirit of the original
@@ -62,10 +65,10 @@ bigger.
   deliberately deferred (see below) to keep Phase 1 surface area small, even though the
   site does ship a Capacitor phone shell elsewhere.
 - **Data files** (mirrors `/data/*.json` pattern already used site-wide):
-  - `game/data/creatures.json` — the Pokédex
-  - `game/data/moves.json` — move definitions
-  - `game/data/types.json` — type effectiveness chart
-  - `game/data/maps/*.json` — tilemap layout + collision + encounter tables + NPCs per map
+  - `data/creatures.json` — the Pokédex
+  - `data/moves.json` — move definitions
+  - `data/types.json` — type effectiveness chart
+  - `data/maps/*.json` — tilemap layout + collision + encounter tables + NPCs per map
 - **Save/load**: `localStorage` for MVP (player position, party, inventory, flags). No
   backend required. A Cloudflare KV-backed save (mirroring the `worker.js` pattern used
   for Strava/travel data) is a natural Phase 2+ option if cross-device saves matter later.
@@ -383,8 +386,8 @@ grinding.
 - Cloud save (KV-backed, matching `worker.js` pattern) instead of localStorage only —
   needs a worker deploy, so it stays opt-in/explicit
 - Hand-drawn/commissioned pixel-art sprite assets — creatures now use procedurally
-  generated pixel-art PNGs (`game/tools/gen_sprites.py`, front + back per species in
-  `game/images/creatures/`) instead of flat circle/square/triangle placeholders, but
+  generated pixel-art PNGs (`tools/gen_sprites.py`, front + back per species in
+  `images/creatures/`) instead of flat circle/square/triangle placeholders, but
   this is still algorithmic art, not hand-painted; a true hand-drawn pass is a later
   option. Overworld tileset/actor sprites are still flat-shape placeholders.
 - Hand-designed creature roster/world names (still build-agent placeholders)
